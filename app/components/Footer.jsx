@@ -1,6 +1,7 @@
 import { assets } from '@/assets/assets';
 import React from 'react'
 import Image from 'next/image'
+import { Judson } from 'next/font/google';
 
 const Footer = ({isDarkMode}) => {
   return (
