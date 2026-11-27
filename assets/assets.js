@@ -80,16 +80,16 @@ export const assets = {
 
 export const workData = [
     {
-        title: "ReconRaccoon",
+        title: "Scarlet",
         description: "Ethical Hacking Project",
         bgImage: "/work-1.png",
-        status: "Ongoing",
+        status: "Completed",
     },
     {
-        title: "Geo based app",
-        description: "Mobile App",
+        title: "The Guild Clothing",
+        description: "E-Commerce website",
         bgImage: '/work-2.png',
-        status: "Future",
+        status: "Ongoing",
     },
     {
         title: "Photography site",
